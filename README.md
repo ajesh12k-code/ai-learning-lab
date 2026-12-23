@@ -16,6 +16,7 @@ A modular, interactive learning platform progressing from foundational search al
 | 03 | How LLMs Actually Work (Tokens, Attention, Temperature & Top-K) | Live |
 | 04 | Context Windows, Memory & KV Cache (Token Budgets, VRAM & Recall) | Live |
 | 05 | Computer Vision & Robot Kinematics (Object Detection, FK & IK) | Live |
+| 06 | Robotics Learning: Reinforcement Learning & Sim-to-Real | Live |
 
 ## Run Locally
 
