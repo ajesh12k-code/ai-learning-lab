@@ -12,6 +12,7 @@ A modular, interactive learning platform progressing from foundational search al
 | :--- | :--- | :--- |
 | 00 | Curriculum & Architecture Overview | Live |
 | 01 | Search Algorithms & Decision Planning (BFS, DFS, Greedy, A*) | Live |
+| 02 | Neural Networks & Learning from Data (Weights, ReLU, Gradient Descent) | Live |
 
 ## Run Locally
 
