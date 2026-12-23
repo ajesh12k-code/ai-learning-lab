@@ -3,10 +3,12 @@ import { OverviewChapter } from '../chapters/ch00-overview';
 import { SearchAlgorithmsChapter } from '../chapters/ch01-search-algorithms';
 import { NeuralNetworksChapter } from '../chapters/ch02-neural-networks';
 import { HowLlmsWorkChapter } from '../chapters/ch03-how-llms-work';
+import { ContextKvCacheChapter } from '../chapters/ch04-context-kv-cache';
 
 export const CHAPTERS: ChapterModule[] = [
   { id: 'overview', number: '00', part: 'Start Here', title: 'Curriculum & Architecture', subtitle: 'How this modular lab works', component: OverviewChapter },
   { id: 'search-algorithms', number: '01', part: 'Part I: Foundations', title: 'Search Algorithms & Planning', subtitle: 'BFS, DFS, Greedy & A* pathfinding', component: SearchAlgorithmsChapter },
   { id: 'neural-networks', number: '02', part: 'Part I: Foundations', title: 'Neural Networks & Learning', subtitle: 'Weights, ReLU, gradient descent', component: NeuralNetworksChapter },
   { id: 'how-llms-work', number: '03', part: 'Part I: Foundations', title: 'How LLMs Actually Work', subtitle: 'Tokens, attention, temperature', component: HowLlmsWorkChapter },
+  { id: 'context-kv-cache', number: '04', part: 'Part I: Foundations', title: 'Context, Memory & KV Cache', subtitle: 'Token budgets, VRAM & recall curves', component: ContextKvCacheChapter },
 ];

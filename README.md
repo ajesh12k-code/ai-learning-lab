@@ -14,6 +14,7 @@ A modular, interactive learning platform progressing from foundational search al
 | 01 | Search Algorithms & Decision Planning (BFS, DFS, Greedy, A*) | Live |
 | 02 | Neural Networks & Learning from Data (Weights, ReLU, Gradient Descent) | Live |
 | 03 | How LLMs Actually Work (Tokens, Attention, Temperature & Top-K) | Live |
+| 04 | Context Windows, Memory & KV Cache (Token Budgets, VRAM & Recall) | Live |
 
 ## Run Locally
 
