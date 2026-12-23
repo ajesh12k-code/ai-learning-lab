@@ -10,6 +10,7 @@ import { BareAgentLoopChapter } from '../chapters/ch07-bare-agent-loop';
 import { CompactionSubagentsChapter } from '../chapters/ch08-compaction-subagents';
 import { ForwardDeployedEngChapter } from '../chapters/ch09-forward-deployed-eng';
 import { PiiUnmaskingProxyChapter } from '../chapters/ch10-pii-unmasking-proxy';
+import { RowLevelSecureRagChapter } from '../chapters/ch11-row-level-secure-rag';
 
 export const CHAPTERS: ChapterModule[] = [
   { id: 'overview', number: '00', part: 'Start Here', title: 'Curriculum & Architecture', subtitle: 'How this modular lab works', component: OverviewChapter },
@@ -23,4 +24,5 @@ export const CHAPTERS: ChapterModule[] = [
   { id: 'compaction-subagents', number: '08', part: 'Part III: Harnesses', title: 'Compaction & Subagent Teams', subtitle: 'Pruning, checkpoints & delegation', component: CompactionSubagentsChapter },
   { id: 'forward-deployed-eng', number: '09', part: 'Part III: Harnesses', title: 'Forward Deployed Engineering', subtitle: 'Legacy adapters, fallbacks & RBAC', component: ForwardDeployedEngChapter },
   { id: 'pii-unmasking-proxy', number: '10', part: 'Part IV: Security', title: 'PII Unmasking Proxy', subtitle: 'Deterministic UUID vault & audit log', component: PiiUnmaskingProxyChapter },
+  { id: 'row-level-secure-rag', number: '11', part: 'Part IV: Security', title: 'Row-Level Secure RAG', subtitle: 'Pre-retrieval index RBAC & isolation', component: RowLevelSecureRagChapter },
 ];
