@@ -6,6 +6,7 @@ import { HowLlmsWorkChapter } from '../chapters/ch03-how-llms-work';
 import { ContextKvCacheChapter } from '../chapters/ch04-context-kv-cache';
 import { VisionKinematicsChapter } from '../chapters/ch05-vision-kinematics';
 import { RlSimToRealChapter } from '../chapters/ch06-rl-sim-to-real';
+import { BareAgentLoopChapter } from '../chapters/ch07-bare-agent-loop';
 
 export const CHAPTERS: ChapterModule[] = [
   { id: 'overview', number: '00', part: 'Start Here', title: 'Curriculum & Architecture', subtitle: 'How this modular lab works', component: OverviewChapter },
@@ -15,4 +16,5 @@ export const CHAPTERS: ChapterModule[] = [
   { id: 'context-kv-cache', number: '04', part: 'Part I: Foundations', title: 'Context, Memory & KV Cache', subtitle: 'Token budgets, VRAM & recall curves', component: ContextKvCacheChapter },
   { id: 'vision-kinematics', number: '05', part: 'Part II: Robotics', title: 'Vision & Robot Kinematics', subtitle: 'Object detection, FK & IK arm control', component: VisionKinematicsChapter },
   { id: 'rl-sim-to-real', number: '06', part: 'Part II: Robotics', title: 'RL & Sim-to-Real Transfer', subtitle: 'Reward shaping, noise & safety shields', component: RlSimToRealChapter },
+  { id: 'bare-agent-loop', number: '07', part: 'Part III: Harnesses', title: 'The Bare Agent Loop & Tools', subtitle: '50-line loop, JSON tools & guardrails', component: BareAgentLoopChapter },
 ];
