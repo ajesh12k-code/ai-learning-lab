@@ -22,6 +22,7 @@ A modular, interactive learning platform progressing from foundational search al
 | 09 | Forward Deployed Engineering (Legacy Adapters, Fallbacks & Production RBAC) | Live |
 | 10 | Deterministic PII Unmasking Proxy (UUID Vault, Entity Linking & Audit Logs) | Live |
 | 11 | Row-Level Secure RAG Engine (Pre-Retrieval Index RBAC & Tenant Isolation) | Live |
+| 12 | Ephemeral Agent Auth Broker (5-Min Scoped OAuth2/JWTs & Lateral Pivot Defense) | Live |
 
 ## Run Locally
 

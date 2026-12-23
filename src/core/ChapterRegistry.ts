@@ -11,6 +11,7 @@ import { CompactionSubagentsChapter } from '../chapters/ch08-compaction-subagent
 import { ForwardDeployedEngChapter } from '../chapters/ch09-forward-deployed-eng';
 import { PiiUnmaskingProxyChapter } from '../chapters/ch10-pii-unmasking-proxy';
 import { RowLevelSecureRagChapter } from '../chapters/ch11-row-level-secure-rag';
+import { EphemeralAuthBrokerChapter } from '../chapters/ch12-ephemeral-auth-broker';
 
 export const CHAPTERS: ChapterModule[] = [
   { id: 'overview', number: '00', part: 'Start Here', title: 'Curriculum & Architecture', subtitle: 'How this modular lab works', component: OverviewChapter },
@@ -25,4 +26,5 @@ export const CHAPTERS: ChapterModule[] = [
   { id: 'forward-deployed-eng', number: '09', part: 'Part III: Harnesses', title: 'Forward Deployed Engineering', subtitle: 'Legacy adapters, fallbacks & RBAC', component: ForwardDeployedEngChapter },
   { id: 'pii-unmasking-proxy', number: '10', part: 'Part IV: Security', title: 'PII Unmasking Proxy', subtitle: 'Deterministic UUID vault & audit log', component: PiiUnmaskingProxyChapter },
   { id: 'row-level-secure-rag', number: '11', part: 'Part IV: Security', title: 'Row-Level Secure RAG', subtitle: 'Pre-retrieval index RBAC & isolation', component: RowLevelSecureRagChapter },
+  { id: 'ephemeral-auth-broker', number: '12', part: 'Part IV: Security', title: 'Ephemeral Agent Auth Broker', subtitle: '5-min scoped JWTs & blast containment', component: EphemeralAuthBrokerChapter },
 ];
