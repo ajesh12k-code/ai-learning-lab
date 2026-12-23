@@ -18,6 +18,7 @@ A modular, interactive learning platform progressing from foundational search al
 | 05 | Computer Vision & Robot Kinematics (Object Detection, FK & IK) | Live |
 | 06 | Robotics Learning: Reinforcement Learning & Sim-to-Real | Live |
 | 07 | The Bare Agent Loop & Tool Execution (50-Line Loop, JSON Tools & Guardrails) | Live |
+| 08 | Context Compaction & Subagent Teams (Pruning, Checkpoints & Delegation) | Live |
 
 ## Run Locally
 
