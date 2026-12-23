@@ -19,6 +19,7 @@ A modular, interactive learning platform progressing from foundational search al
 | 06 | Robotics Learning: Reinforcement Learning & Sim-to-Real | Live |
 | 07 | The Bare Agent Loop & Tool Execution (50-Line Loop, JSON Tools & Guardrails) | Live |
 | 08 | Context Compaction & Subagent Teams (Pruning, Checkpoints & Delegation) | Live |
+| 09 | Forward Deployed Engineering (Legacy Adapters, Fallbacks & Production RBAC) | Live |
 
 ## Run Locally
 

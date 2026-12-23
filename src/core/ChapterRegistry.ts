@@ -8,6 +8,7 @@ import { VisionKinematicsChapter } from '../chapters/ch05-vision-kinematics';
 import { RlSimToRealChapter } from '../chapters/ch06-rl-sim-to-real';
 import { BareAgentLoopChapter } from '../chapters/ch07-bare-agent-loop';
 import { CompactionSubagentsChapter } from '../chapters/ch08-compaction-subagents';
+import { ForwardDeployedEngChapter } from '../chapters/ch09-forward-deployed-eng';
 
 export const CHAPTERS: ChapterModule[] = [
   { id: 'overview', number: '00', part: 'Start Here', title: 'Curriculum & Architecture', subtitle: 'How this modular lab works', component: OverviewChapter },
@@ -19,4 +20,5 @@ export const CHAPTERS: ChapterModule[] = [
   { id: 'rl-sim-to-real', number: '06', part: 'Part II: Robotics', title: 'RL & Sim-to-Real Transfer', subtitle: 'Reward shaping, noise & safety shields', component: RlSimToRealChapter },
   { id: 'bare-agent-loop', number: '07', part: 'Part III: Harnesses', title: 'The Bare Agent Loop & Tools', subtitle: '50-line loop, JSON tools & guardrails', component: BareAgentLoopChapter },
   { id: 'compaction-subagents', number: '08', part: 'Part III: Harnesses', title: 'Compaction & Subagent Teams', subtitle: 'Pruning, checkpoints & delegation', component: CompactionSubagentsChapter },
+  { id: 'forward-deployed-eng', number: '09', part: 'Part III: Harnesses', title: 'Forward Deployed Engineering', subtitle: 'Legacy adapters, fallbacks & RBAC', component: ForwardDeployedEngChapter },
 ];
