@@ -1,0 +1,21 @@
+# AI, Robotics & Security Engineering Lab
+
+**Live Interactive App:** [https://ajesh12k-code.github.io/ai-learning-lab/](https://ajesh12k-code.github.io/ai-learning-lab/)
+
+[![Deploy to GitHub Pages](https://github.com/ajesh12k-code/ai-learning-lab/actions/workflows/deploy.yml/badge.svg)](https://github.com/ajesh12k-code/ai-learning-lab/actions/workflows/deploy.yml)
+
+A modular, interactive learning platform progressing from foundational search algorithms and neural networks to robotics learning, autonomous agent harnesses, enterprise AI security, and EU AI Act governance.
+
+## Published Chapters
+
+| Ch | Module | Status |
+| :--- | :--- | :--- |
+| 00 | Curriculum & Architecture Overview | Live |
+| 01 | Search Algorithms & Decision Planning (BFS, DFS, Greedy, A*) | Live |
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
