@@ -96,7 +96,7 @@ export const SearchAlgorithmsChapter: React.FC = () => {
             onChange={(e) => setWeight(parseFloat(e.target.value))}
             style={{ width: '100%' }}
           />
-          <div style={{ fontSize: 11, color: '#64748b' }}>0 = Dijkstra | 1.0 = Optimal | >1 = Fast Approx</div>
+          <div style={{ fontSize: 11, color: '#64748b' }}>0 = Dijkstra | 1.0 = Optimal | &gt;1 = Fast Approx</div>
         </div>
 
         <div>
