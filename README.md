@@ -24,6 +24,7 @@ A modular, interactive learning platform progressing from foundational search al
 | 11 | Row-Level Secure RAG Engine (Pre-Retrieval Index RBAC & Tenant Isolation) | Live |
 | 12 | Ephemeral Agent Auth Broker (5-Min Scoped OAuth2/JWTs & Lateral Pivot Defense) | Live |
 | 13 | AI Supply Chain & Model Weight Scanner (Safetensors, SHA-256 & Trojan Gate) | Live |
+| 14 | Multi-Turn Crescendo & Prompt Injection (Trajectory Scoring & XML Delimiters) | Live |
 
 ## Run Locally
 

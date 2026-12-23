@@ -13,6 +13,7 @@ import { PiiUnmaskingProxyChapter } from '../chapters/ch10-pii-unmasking-proxy';
 import { RowLevelSecureRagChapter } from '../chapters/ch11-row-level-secure-rag';
 import { EphemeralAuthBrokerChapter } from '../chapters/ch12-ephemeral-auth-broker';
 import { SupplyChainScannerChapter } from '../chapters/ch13-supply-chain-scanner';
+import { CrescendoPromptInjectionChapter } from '../chapters/ch14-crescendo-prompt-injection';
 
 export const CHAPTERS: ChapterModule[] = [
   { id: 'overview', number: '00', part: 'Start Here', title: 'Curriculum & Architecture', subtitle: 'How this modular lab works', component: OverviewChapter },
@@ -29,4 +30,5 @@ export const CHAPTERS: ChapterModule[] = [
   { id: 'row-level-secure-rag', number: '11', part: 'Part IV: Security', title: 'Row-Level Secure RAG', subtitle: 'Pre-retrieval index RBAC & isolation', component: RowLevelSecureRagChapter },
   { id: 'ephemeral-auth-broker', number: '12', part: 'Part IV: Security', title: 'Ephemeral Agent Auth Broker', subtitle: '5-min scoped JWTs & blast containment', component: EphemeralAuthBrokerChapter },
   { id: 'supply-chain-scanner', number: '13', part: 'Part IV: Security', title: 'Model Weight Scanner', subtitle: 'Safetensors, SHA-256 & trojan gate', component: SupplyChainScannerChapter },
+  { id: 'crescendo-prompt-injection', number: '14', part: 'Part V: Guardrails', title: 'Crescendo & Prompt Injection', subtitle: 'Multi-turn drift & data delimiters', component: CrescendoPromptInjectionChapter },
 ];
