@@ -20,6 +20,7 @@ A modular, interactive learning platform progressing from foundational search al
 | 07 | The Bare Agent Loop & Tool Execution (50-Line Loop, JSON Tools & Guardrails) | Live |
 | 08 | Context Compaction & Subagent Teams (Pruning, Checkpoints & Delegation) | Live |
 | 09 | Forward Deployed Engineering (Legacy Adapters, Fallbacks & Production RBAC) | Live |
+| 10 | Deterministic PII Unmasking Proxy (UUID Vault, Entity Linking & Audit Logs) | Live |
 
 ## Run Locally
 
