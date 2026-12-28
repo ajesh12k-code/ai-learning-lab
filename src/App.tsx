@@ -1,43 +1,95 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { CHAPTERS } from './core/ChapterRegistry';
+import { Sidebar } from './components/Sidebar';
+import { ChapterPager } from './components/ChapterPager';
+import { OverviewChapter } from './chapters/ch00-overview';
 
-export default function App() {
-  const [activeId, setActiveId] = useState<string>(CHAPTERS[0].id);
-  const current = CHAPTERS.find((c) => c.id === activeId) || CHAPTERS[0];
+const STORAGE_KEY = 'ai_lab_visited_v1';
+
+export const App: React.FC = () => {
+  const [activeId, setActiveId] = useState<string>('overview');
+  const [mobileOpen, setMobileOpen] = useState<boolean>(false);
+  const [visitedIds, setVisitedIds] = useState<string[]>(() => {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      return saved ? JSON.parse(saved) : [];
+    } catch {
+      return [];
+    }
+  });
+
+  const mainRef = useRef<HTMLElement>(null);
+
+  const handleSelect = (id: string) => {
+    setActiveId(id);
+    setMobileOpen(false);
+    if (id !== 'overview') {
+      setVisitedIds((prev) => {
+        if (prev.includes(id)) return prev;
+        const updated = [...prev, id];
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
+        } catch {
+          // ignore storage errors
+        }
+        return updated;
+      });
+    }
+  };
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [activeId]);
+
+  const current = CHAPTERS.find((c) => c.id === activeId) ?? CHAPTERS[0];
   const ActiveComponent = current.component;
 
   return (
-    <div style={{ display: 'flex', minHeight: '100vh' }}>
-      <aside style={{ width: 290, background: '#0b1120', borderRight: '1px solid #1e293b', padding: 20 }}>
-        <div style={{ fontWeight: 700, fontSize: 16, color: '#38bdf8', marginBottom: 20 }}>
-          AI & Security Lab
-        </div>
-        {CHAPTERS.map((ch) => (
+    <>
+      <a href="#main-content" className="skip-link">
+        Skip to main content
+      </a>
+
+      <div className="lab-shell">
+        <header className="mobile-header">
+          <span style={{ fontWeight: 800, color: '#38bdf8', fontSize: 15 }}>AI & Security Lab</span>
           <button
-            key={ch.id}
-            onClick={() => setActiveId(ch.id)}
+            type="button"
+            onClick={() => setMobileOpen((o) => !o)}
+            aria-expanded={mobileOpen}
             style={{
-              display: 'block',
-              width: '100%',
-              textAlign: 'left',
-              padding: '10px 12px',
-              marginBottom: 8,
-              borderRadius: 8,
-              border: '1px solid',
-              borderColor: ch.id === current.id ? '#38bdf8' : 'transparent',
-              background: ch.id === current.id ? '#1e293b' : 'transparent',
+              background: '#1e293b',
               color: '#f8fafc',
+              border: '1px solid #334155',
+              borderRadius: 6,
+              padding: '6px 12px',
+              fontSize: 13,
+              fontWeight: 700,
               cursor: 'pointer',
             }}
           >
-            <div style={{ fontSize: 11, color: '#94a3b8' }}>{ch.part} • Ch {ch.number}</div>
-            <div style={{ fontSize: 14, fontWeight: 600 }}>{ch.title}</div>
+            {mobileOpen ? 'Close Menu' : 'Chapters ▾'}
           </button>
-        ))}
-      </aside>
-      <main style={{ flex: 1, padding: 36, overflowY: 'auto' }}>
-        <ActiveComponent />
-      </main>
-    </div>
+        </header>
+
+        <Sidebar
+          activeId={activeId}
+          visitedIds={visitedIds}
+          mobileOpen={mobileOpen}
+          onSelect={handleSelect}
+        />
+
+        <main id="main-content" ref={mainRef} tabIndex={-1} className="lab-main">
+          {current.id === 'overview' ? (
+            <OverviewChapter onSelectChapter={handleSelect} />
+          ) : (
+            <ActiveComponent />
+          )}
+          <ChapterPager activeId={activeId} onSelect={handleSelect} />
+        </main>
+      </div>
+    </>
   );
-}
+};
+
+export default App;
