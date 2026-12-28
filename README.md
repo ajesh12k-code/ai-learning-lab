@@ -30,6 +30,7 @@ A modular, interactive learning platform progressing from foundational search al
 | 17 | Continuous CI/CD Evaluation Harness & LLM-as-a-Judge (Golden Datasets & Bias Calibration) | Live |
 | 18 | Automated Adversarial Red-Teaming & Attack Mutators (Obfuscation & PAIR Loops) | Live |
 | 19 | Runtime Observability, Behavioral Drift & Kill-Switch Governance (OTel GenAI & Circuit Breakers) | Live |
+| 20 | EU AI Act Compliance, Model Cards & End-to-End Governance (Capstone) | Live |
 
 ## Run Locally
 
