@@ -16,6 +16,7 @@ import { SupplyChainScannerChapter } from '../chapters/ch13-supply-chain-scanner
 import { CrescendoPromptInjectionChapter } from '../chapters/ch14-crescendo-prompt-injection';
 import { McpInspectionGatewayChapter } from '../chapters/ch15-mcp-inspection-gateway';
 import { MultiAgentIsolationChapter } from '../chapters/ch16-multi-agent-isolation';
+import { CicdEvalHarnessChapter } from '../chapters/ch17-cicd-eval-harness';
 
 export const CHAPTERS: ChapterModule[] = [
   { id: 'overview', number: '00', part: 'Start Here', title: 'Curriculum & Architecture', subtitle: 'How this modular lab works', component: OverviewChapter },
@@ -35,4 +36,5 @@ export const CHAPTERS: ChapterModule[] = [
   { id: 'crescendo-prompt-injection', number: '14', part: 'Part V: Guardrails', title: 'Crescendo & Prompt Injection', subtitle: 'Multi-turn drift & data delimiters', component: CrescendoPromptInjectionChapter },
   { id: 'mcp-inspection-gateway', number: '15', part: 'Part V: Guardrails', title: 'MCP Inspection Gateway', subtitle: 'Tool hash pinning & SSRF firewall', component: McpInspectionGatewayChapter },
   { id: 'multi-agent-isolation', number: '16', part: 'Part V: Guardrails', title: 'Multi-Agent Isolation Pipeline', subtitle: 'Quarantined researcher & schema airlock', component: MultiAgentIsolationChapter },
+  { id: 'cicd-eval-harness', number: '17', part: 'Part VI: Eval & Governance', title: 'CI/CD Eval & LLM-as-a-Judge', subtitle: 'Golden datasets, judge bias & gates', component: CicdEvalHarnessChapter },
 ];
