@@ -18,6 +18,7 @@ import { McpInspectionGatewayChapter } from '../chapters/ch15-mcp-inspection-gat
 import { MultiAgentIsolationChapter } from '../chapters/ch16-multi-agent-isolation';
 import { CicdEvalHarnessChapter } from '../chapters/ch17-cicd-eval-harness';
 import { AutomatedRedTeamingChapter } from '../chapters/ch18-automated-red-teaming';
+import { RuntimeObservabilityChapter } from '../chapters/ch19-runtime-observability-killswitch';
 
 export const CHAPTERS: ChapterModule[] = [
   { id: 'overview', number: '00', part: 'Start Here', title: 'Curriculum & Architecture', subtitle: 'How this modular lab works', component: OverviewChapter },
@@ -39,4 +40,5 @@ export const CHAPTERS: ChapterModule[] = [
   { id: 'multi-agent-isolation', number: '16', part: 'Part V: Guardrails', title: 'Multi-Agent Isolation Pipeline', subtitle: 'Quarantined researcher & schema airlock', component: MultiAgentIsolationChapter },
   { id: 'cicd-eval-harness', number: '17', part: 'Part VI: Eval & Governance', title: 'CI/CD Eval & LLM-as-a-Judge', subtitle: 'Golden datasets, judge bias & gates', component: CicdEvalHarnessChapter },
   { id: 'automated-red-teaming', number: '18', part: 'Part VI: Eval & Governance', title: 'Automated Red-Teaming', subtitle: 'Obfuscation & evolutionary PAIR loops', component: AutomatedRedTeamingChapter },
+  { id: 'runtime-observability', number: '19', part: 'Part VI: Eval & Governance', title: 'Runtime Telemetry & Kill-Switch', subtitle: 'OTel GenAI spans, drift & revocation', component: RuntimeObservabilityChapter },
 ];
