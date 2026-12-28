@@ -26,6 +26,7 @@ A modular, interactive learning platform progressing from foundational search al
 | 13 | AI Supply Chain & Model Weight Scanner (Safetensors, SHA-256 & Trojan Gate) | Live |
 | 14 | Multi-Turn Crescendo & Prompt Injection (Trajectory Scoring & XML Delimiters) | Live |
 | 15 | Model Context Protocol (MCP) Gateway & Inspection Proxy (Tool Pinning & Arg Firewall) | Live |
+| 16 | Multi-Agent Isolation & Sanitization Pipeline (Quarantined Researcher & Schema Airlock) | Live |
 
 ## Run Locally
 
