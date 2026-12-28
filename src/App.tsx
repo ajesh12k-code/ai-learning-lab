@@ -3,11 +3,13 @@ import { CHAPTERS } from './core/ChapterRegistry';
 import { Sidebar } from './components/Sidebar';
 import { ChapterPager } from './components/ChapterPager';
 import { OverviewChapter } from './chapters/ch00-overview';
+import { RecruiterQuizChapter } from './chapters/ch21-recruiter-quiz';
 
 const STORAGE_KEY = 'ai_lab_visited_v1';
 
 export const App: React.FC = () => {
   const [activeId, setActiveId] = useState<string>('overview');
+  const [quizChapter, setQuizChapter] = useState<string | undefined>(undefined);
   const [mobileOpen, setMobileOpen] = useState<boolean>(false);
   const [visitedIds, setVisitedIds] = useState<string[]>(() => {
     try {
@@ -21,9 +23,12 @@ export const App: React.FC = () => {
   const mainRef = useRef<HTMLElement>(null);
 
   const handleSelect = (id: string) => {
+    if (id === 'recruiter-quiz') {
+      setQuizChapter(undefined);
+    }
     setActiveId(id);
     setMobileOpen(false);
-    if (id !== 'overview') {
+    if (id !== 'overview' && id !== 'recruiter-quiz') {
       setVisitedIds((prev) => {
         if (prev.includes(id)) return prev;
         const updated = [...prev, id];
@@ -35,6 +40,12 @@ export const App: React.FC = () => {
         return updated;
       });
     }
+  };
+
+  const handlePracticeChapterQuiz = (chapterNum: string) => {
+    setQuizChapter(chapterNum);
+    setActiveId('recruiter-quiz');
+    setMobileOpen(false);
   };
 
   useEffect(() => {
@@ -80,12 +91,18 @@ export const App: React.FC = () => {
         />
 
         <main id="main-content" ref={mainRef} tabIndex={-1} className="lab-main">
-          {current.id === 'overview' ? (
+          {activeId === 'recruiter-quiz' ? (
+            <RecruiterQuizChapter initialChapter={quizChapter} onOpenChapter={handleSelect} />
+          ) : current.id === 'overview' ? (
             <OverviewChapter onSelectChapter={handleSelect} />
           ) : (
             <ActiveComponent />
           )}
-          <ChapterPager activeId={activeId} onSelect={handleSelect} />
+          <ChapterPager
+            activeId={activeId}
+            onSelect={handleSelect}
+            onPracticeChapterQuiz={handlePracticeChapterQuiz}
+          />
         </main>
       </div>
     </>

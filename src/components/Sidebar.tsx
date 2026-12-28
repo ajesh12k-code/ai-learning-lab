@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { CHAPTERS } from '../core/ChapterRegistry';
 import { ChapterModule } from '../core/types';
+import { ALL_QUIZ_QUESTIONS } from '../chapters/ch21-recruiter-quiz/bank';
 
 interface SidebarProps {
   activeId: string;
@@ -57,8 +58,8 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeId, visitedIds, mobileOp
             style={{
               width: '100%',
               textAlign: 'left',
-              padding: '11px 12px',
-              marginBottom: 14,
+              padding: '10px 12px',
+              marginBottom: 8,
               borderRadius: 9,
               border: activeId === overview.id ? '1px solid #38bdf8' : '1px solid #334155',
               background: activeId === overview.id ? '#172554' : '#1e293b',
@@ -67,12 +68,35 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeId, visitedIds, mobileOp
               display: 'block',
             }}
           >
-            <div style={{ fontSize: 11, fontWeight: 700, color: '#38bdf8', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+            <div style={{ fontSize: 11, fontWeight: 700, color: '#38bdf8', textTransform: 'uppercase' }}>
               Home • Start Here
             </div>
             <div style={{ fontSize: 14, fontWeight: 700, marginTop: 2 }}>Overview & Curriculum</div>
           </button>
         )}
+
+        <button
+          type="button"
+          onClick={() => onSelect('recruiter-quiz')}
+          aria-current={activeId === 'recruiter-quiz' ? 'page' : undefined}
+          style={{
+            width: '100%',
+            textAlign: 'left',
+            padding: '10px 12px',
+            marginBottom: 14,
+            borderRadius: 9,
+            border: activeId === 'recruiter-quiz' ? '1px solid #4ade80' : '1px solid #166534',
+            background: activeId === 'recruiter-quiz' ? '#14532d' : 'rgba(20, 83, 45, 0.35)',
+            color: '#f8fafc',
+            cursor: 'pointer',
+            display: 'block',
+          }}
+        >
+          <div style={{ fontSize: 11, fontWeight: 700, color: '#4ade80', textTransform: 'uppercase' }}>
+            Interview Prep • {ALL_QUIZ_QUESTIONS.length} Qs
+          </div>
+          <div style={{ fontSize: 14, fontWeight: 700, marginTop: 2 }}>Recruiter Quiz & Mock Lab</div>
+        </button>
 
         <div style={{ display: 'grid', gap: 8 }}>
           {partGroups.map(({ part, chapters }, idx) => {
