@@ -25,6 +25,7 @@ A modular, interactive learning platform progressing from foundational search al
 | 12 | Ephemeral Agent Auth Broker (5-Min Scoped OAuth2/JWTs & Lateral Pivot Defense) | Live |
 | 13 | AI Supply Chain & Model Weight Scanner (Safetensors, SHA-256 & Trojan Gate) | Live |
 | 14 | Multi-Turn Crescendo & Prompt Injection (Trajectory Scoring & XML Delimiters) | Live |
+| 15 | Model Context Protocol (MCP) Gateway & Inspection Proxy (Tool Pinning & Arg Firewall) | Live |
 
 ## Run Locally
 
